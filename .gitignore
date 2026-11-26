@@ -3,3 +3,16 @@ node_modules/
 *.log
 __pycache__/
 *.pyc
+
+# Local configuration and generated files
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.vite/
+.pytest_cache/
+
+/backend/kb_qa.db*
+/backend/uploads/
+/frontend/dist/
